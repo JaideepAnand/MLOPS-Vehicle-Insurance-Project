@@ -1,0 +1,8 @@
+import os
+from dotenv import load_dotenv
+from src.constants import MONGODB_URL_KEY
+
+load_dotenv()
+
+print("Variable:", MONGODB_URL_KEY)
+print("URL found:", bool(os.getenv(MONGODB_URL_KEY)))
